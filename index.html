@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Clayium Web Browser documentation: download, fork, install, run, deploy, and troubleshoot.">
+  <meta name="theme-color" content="#f7f7f7">
+  <title>Clayium Web Browser documentation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header id="site-header">
+    <a class="header-brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">C</span>
+      <h2>The Clayium Projects</h2>
+    </a>
+    <nav class="header-links" aria-label="Primary">
+      <a href="#docs">Docs</a>
+      <a href="#download">Download</a>
+      <a href="#fork">Fork</a>
+      <a href="#install">How to install</a>
+    </nav>
+  </header>
+
+  <div id="main-wrapper">
+    <nav id="sidebar-left" class="sidebar-nav" aria-label="Documentation">
+      <section class="sidebar-primary">
+        <a href="#top" class="selected">Clayium Web Browser</a>
+        <a href="#docs">Documentation</a>
+        <a href="#download">Download</a>
+        <a href="#fork">Fork</a>
+        <a href="#install">How to install</a>
+        <a href="#deploy">Deploy</a>
+        <a href="#troubleshooting">Troubleshooting</a>
+      </section>
+
+      <section class="sidebar-quick-links">
+        <h4>Quick links</h4>
+        <a href="https://github.com/UserArham/clayium/issues">Report bugs</a>
+        <a href="https://github.com/UserArham/clayium/discussions">Discuss</a>
+        <a href="https://github.com/UserArham/clayium/pulls">Pull requests</a>
+      </section>
+
+      <section class="sidebar-other-sites">
+        <h4>Other sites</h4>
+        <a href="https://userarham.github.io/clayium/">Hosted Clayium</a>
+        <a href="https://github.com/UserArham/clayium">Source repository</a>
+      </section>
+
+      <section class="sidebar-projects">
+        <h4>Clayium projects</h4>
+        <a href="https://github.com/UserArham/clayium">Clayium</a>
+        <a href="https://userarham.github.io/clayium/">Clayium Browser</a>
+      </section>
+
+      <section class="sidebar-license" role="complementary">
+        Source code and documentation licensing follows the notices in the upstream repository.
+        <a href="https://github.com/UserArham/clayium/blob/main/LICENSE">License</a>
+        <a href="https://github.com/UserArham/clayium/blob/main/LICENSE.txt">License.txt</a>
+      </section>
+    </nav>
+
+    <main id="main">
+      <div id="top"></div>
+      <div class="breadcrumbs">Clayium Projects / Clayium / Web Browser</div>
+      <h1>Clayium Web Browser</h1>
+
+      <p>
+        Clayium is an open-source browser project. The <strong>Clayium Web Browser</strong>
+        is a static web app that runs inside a modern browser: it provides tabbed browsing,
+        incognito windows, pinned tabs, split view, bookmarks, history, search,
+        multiple Windows-inspired appearances, built-in <code>clayium://</code> pages,
+        and Wisp-powered page loading. It is not a separate Chromium binary.
+      </p>
+      <p>
+        The public hosted version needs no local installation. A local or self-hosted
+        copy can be served as static files; there is no JavaScript build step.
+      </p>
+
+      <section id="docs" aria-labelledby="docs-title">
+        <h2 id="docs-title">Documentation</h2>
+        <div class="two-column-container">
+          <div class="column">
+            <h4 id="learn-how-to" tabindex="-1"><a class="header-anchor" href="#learn-how-to">Learn how to</a></h4>
+            <ul>
+              <li><a href="https://userarham.github.io/clayium/">Open the hosted Clayium Browser</a></li>
+              <li><a href="#download">Download Clayium source</a></li>
+              <li><a href="#install">Run Clayium locally</a></li>
+              <li><a href="#fork">Fork Clayium</a></li>
+              <li><a href="#deploy">Deploy Clayium to a static host</a></li>
+              <li><a href="#troubleshooting">Troubleshoot Clayium</a></li>
+              <li><a href="https://github.com/UserArham/clayium/blob/main/README.md">Read the upstream README</a></li>
+            </ul>
+
+            <h4 id="built-in-pages" tabindex="-1"><a class="header-anchor" href="#built-in-pages">Built-in pages</a></h4>
+            <ul class="built-in-pages">
+              <li><code>clayium://about</code></li>
+              <li><code>clayium://newtab</code></li>
+              <li><code>clayium://themes</code></li>
+              <li><code>clayium://flags</code></li>
+              <li><code>clayium://wisp</code></li>
+              <li><code>clayium://bookmarks</code></li>
+              <li><code>clayium://history</code></li>
+              <li><code>clayium://notes</code></li>
+              <li><code>clayium://todo</code></li>
+              <li><code>clayium://calculator</code></li>
+              <li><code>clayium://shortcuts</code></li>
+              <li><code>clayium://clayium-urls</code></li>
+            </ul>
+            <p>Enter a built-in address in Clayium's address bar, not in your outer browser. Some flag changes require restarting Clayium.</p>
+          </div>
+
+          <div class="column">
+            <h4 id="features" tabindex="-1"><a class="header-anchor" href="#features">Features</a></h4>
+            <ul>
+              <li>Tabbed browsing, incognito windows, pinned tabs, and closed-tab reopening</li>
+              <li>Tab rearrangement, split view, zoom, and configurable startup behavior</li>
+              <li>Eight Windows visual styles and appearance settings</li>
+              <li>Chrome (Google results, default), Bing, DuckDuckGo, Yahoo, Brave, and Yandex search</li>
+              <li><code>clayium://search-engine</code> or <strong>Settings → Search</strong> selects the search engine</li>
+              <li>Wisp URL support with a configurable Wisp server</li>
+              <li>Bookmarks, history, notes, to-do, calculator, password, and other tools</li>
+              <li>Built-in <code>clayium://flags</code> experiments and diagnostic pages</li>
+            </ul>
+
+            <h4 id="project-layout" tabindex="-1"><a class="header-anchor" href="#project-layout">Project layout</a></h4>
+            <ul class="file-list">
+              <li><code>index.html</code> — application shell</li>
+              <li><code>css/</code> — Clayium styles and themes</li>
+              <li><code>js/</code> — browser interface logic</li>
+              <li><code>public/</code> — assets, pages, and themes</li>
+              <li><code>wisp/</code> — Wisp transport and bundled components</li>
+              <li><code>proxy/</code> — optional separate HTTP/2 proxy backend</li>
+              <li><code>.nojekyll</code> — disable Jekyll processing on supported static hosts</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3>Requirements</h3>
+        <table>
+          <thead>
+            <tr><th>Use case</th><th>Requirements</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Use hosted Clayium</td><td>A modern web browser and internet access. No local installation.</td></tr>
+            <tr><td>Run from source</td><td>A static web server; Git is optional when using a ZIP download. A modern web browser.</td></tr>
+            <tr><td>Fork and contribute</td><td>Git, a GitHub account, and a text editor.</td></tr>
+            <tr><td>Serve locally</td><td>Python 3 <em>or</em> Node.js <em>or</em> PHP; no Clayium build step.</td></tr>
+            <tr><td>Browse websites</td><td>Access to a reachable Wisp server. The documented default is <code>wss://anura.pro</code>.</td></tr>
+            <tr><td>Secure context</td><td><code>http://localhost</code> or HTTPS. Do not use <code>file://</code>.</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="download" aria-labelledby="download-title">
+        <h2 id="download-title">Download</h2>
+        <p>
+          Upstream Clayium does not list a separate native installer or release binary.
+          The source download contains the static web app; serve it using the instructions below.
+        </p>
+
+        <h3 id="download-hosted">Use Clayium without downloading</h3>
+        <p><a class="button button-primary" href="https://userarham.github.io/clayium/">Open hosted Clayium</a></p>
+
+        <h3 id="download-zip">Download source ZIP</h3>
+        <p>
+          Download the current <code>main</code> branch as a ZIP. Extract it and serve the
+          extracted directory; do not merely open <code>index.html</code>.
+        </p>
+        <p><a class="button button-primary" href="https://github.com/UserArham/clayium/archive/refs/heads/main.zip">Download Clayium source ZIP</a></p>
+        <p>GitHub names the extracted folder <code>clayium-main</code> unless your archive tool chooses another name.</p>
+
+        <h3 id="download-git">Clone the repository</h3>
+        <pre><code>git clone https://github.com/UserArham/clayium.git
+cd clayium</code></pre>
+
+        <p>
+          <a href="https://github.com/UserArham/clayium">Repository</a> ·
+          <a href="https://github.com/UserArham/clayium/releases">Releases</a> ·
+          <a href="https://github.com/UserArham/clayium/tags">Tags</a> ·
+          <a href="https://github.com/UserArham/clayium/archive/refs/heads/main.zip">Current-main ZIP</a>
+        </p>
+      </section>
+
+      <section id="fork" aria-labelledby="fork-title">
+        <h2 id="fork-title">Fork</h2>
+        <p>
+          A fork creates your own GitHub copy. Fork first, then clone your fork rather
+          than cloning only the upstream repository if you intend to contribute changes.
+        </p>
+
+        <ol>
+          <li>
+            <p><strong>Fork on GitHub.</strong> Open <a href="https://github.com/UserArham/clayium">UserArham/clayium</a> and choose <strong>Fork</strong>. GitHub creates <code>YOUR-USERNAME/clayium</code>.</p>
+            <p><a class="button button-primary" href="https://github.com/UserArham/clayium/fork">Fork Clayium on GitHub</a></p>
+          </li>
+          <li>
+            <p><strong>Clone your fork.</strong> Replace <code>YOUR-USERNAME</code> with your GitHub username.</p>
+            <pre><code>git clone https://github.com/YOUR-USERNAME/clayium.git
+cd clayium</code></pre>
+          </li>
+          <li>
+            <p><strong>Add upstream.</strong> Keep access to later changes from the original project.</p>
+            <pre><code>git remote add upstream https://github.com/UserArham/clayium.git
+git fetch upstream</code></pre>
+          </li>
+          <li>
+            <p><strong>Create a branch.</strong> Work on a focused change and run Clayium locally.</p>
+            <pre><code>git switch -c my-clayium-change</code></pre>
+          </li>
+          <li>
+            <p><strong>Submit a pull request.</strong> Push your branch to your fork and propose the change to <code>UserArham/clayium</code>. Check existing issues and project contribution notices first.</p>
+            <pre><code>git push -u origin my-clayium-change</code></pre>
+          </li>
+        </ol>
+
+        <h3>Using GitHub CLI</h3>
+        <pre><code>gh repo fork UserArham/clayium --clone
+cd clayium</code></pre>
+        <p>GitHub CLI is optional; it is not required for Clayium itself or for serving it locally.</p>
+      </section>
+
+      <section id="install" aria-labelledby="install-title">
+        <h2 id="install-title">How to install</h2>
+        <p>
+          There are two simple choices: use the hosted app, or run Clayium locally.
+          Local installation means serving Clayium's files, not compiling Chromium or installing a native Clayium binary.
+        </p>
+
+        <h3>Option 1: Use the hosted version</h3>
+        <ol>
+          <li>Open <a href="https://userarham.github.io/clayium/">https://userarham.github.io/clayium/</a>.</li>
+          <li>Use Clayium in a modern browser.</li>
+          <li>If needed, adjust <strong>Settings → Network</strong> or inspect <code>clayium://wisp</code>.</li>
+        </ol>
+
+        <h3>Option 2: Run locally from source</h3>
+
+        <h4>1. Get the source</h4>
+        <p><strong>With Git:</strong></p>
+        <pre><code>git clone https://github.com/UserArham/clayium.git
+cd clayium</code></pre>
+        <p><strong>With a ZIP:</strong> extract Clayium and change to the directory containing <code>index.html</code>. For a GitHub <code>main</code> ZIP, this is commonly:</p>
+        <pre><code>cd clayium-main</code></pre>
+
+        <h4>2. Start a static web server</h4>
+        <p>Choose one server. Run it from the directory containing <code>index.html</code>.</p>
+
+        <table>
+          <thead><tr><th>Platform</th><th>Command</th></tr></thead>
+          <tbody>
+            <tr><td>macOS or Linux, Python</td><td><pre><code>python3 -m http.server 8000</code></pre></td></tr>
+            <tr><td>Windows, Python</td><td><pre><code>py -m http.server 8000</code></pre></td></tr>
+            <tr><td>Any platform, Node.js</td><td><pre><code>npx serve .</code></pre></td></tr>
+            <tr><td>Any platform, PHP</td><td><pre><code>php -S localhost:8000</code></pre></td></tr>
+          </tbody>
+        </table>
+        <p>
+          Python is installed as <code>python3</code> on macOS and Linux and commonly
+          as <code>py</code> on Windows. PHP is only an alternative when it is installed.
+          Node.js is only needed if you choose an <code>npx</code> server; Clayium has no npm build.
+        </p>
+
+        <h4>3. Open Clayium in your browser</h4>
+        <ul>
+          <li>Python or PHP on port 8000: <a href="http://localhost:8000">http://localhost:8000</a></li>
+          <li><code>npx serve</code>: use the local address printed in the terminal.</li>
+          <li>Keep the server process running while using Clayium.</li>
+          <li>Stop it with <kbd>Ctrl</kbd> + <kbd>C</kbd> when finished.</li>
+        </ul>
+
+        <div class="important">
+          <h3>Secure context and complete static files</h3>
+          <ul>
+            <li>Serve over <code>http://localhost</code> or HTTPS. Opening <code>index.html</code> with <code>file://</code> is unsupported.</li>
+            <li>Serve the complete repository directory, including JavaScript, CSS, Wisp, public assets, worker files, and themes.</li>
+            <li>Clayium itself needs no <code>npm install</code>, <code>npm run build</code>, bundler, or compilation.</li>
+            <li><code>npx serve .</code> downloads or uses a temporary static server package; it does not install Clayium as an npm package.</li>
+            <li>Wisp connection problems are separate from failure to serve Clayium's local files.</li>
+          </ul>
+        </div>
+
+        <h3 id="networking">Networking</h3>
+        <p>
+          Clayium's Wisp support loads websites through a Wisp server. The documented
+          default is <code>wss://anura.pro</code>; it can be changed and tested under
+          <strong>Settings → Network</strong>. <code>clayium://wisp</code> shows connection diagnostics.
+          Local Clayium files alone do not provide a Wisp server or guarantee website access.
+          A secure hosted page should use a secure <code>wss://</code> Wisp endpoint.
+        </p>
+        <p>The separate <code>proxy/</code> backend is optional and is not required for the basic Wisp setup.</p>
+      </section>
+
+      <section id="deploy" aria-labelledby="deploy-title">
+        <h2 id="deploy-title">Deploy your own copy</h2>
+        <p>Publish the repository root as a static website. Leave the build command empty; no build output directory is generated.</p>
+
+        <h3>GitHub Pages</h3>
+        <ol>
+          <li>Fork or upload Clayium to your repository.</li>
+          <li>Enable GitHub Pages for the repository.</li>
+          <li>Publish the <code>main</code> branch from the repository root.</li>
+          <li>Retain <code>.nojekyll</code> at the site root.</li>
+          <li>Open the HTTPS address shown by GitHub Pages.</li>
+        </ol>
+
+        <h3>Netlify, Vercel, or another static host</h3>
+        <table>
+          <thead><tr><th>Setting</th><th>Value</th></tr></thead>
+          <tbody>
+            <tr><td>Build command</td><td>Empty / no build</td></tr>
+            <tr><td>Publish directory</td><td><code>.</code> (repository root)</td></tr>
+            <tr><td>Output directory</td><td>Not applicable; no output is generated</td></tr>
+            <tr><td>Install command</td><td>Empty; no npm dependencies need installing for Clayium</td></tr>
+          </tbody>
+        </table>
+        <p>
+          Preserve file names, capitalization, subdirectories, worker scripts, WASM,
+          JSON, CSS, images, fonts, and other static assets. Ensure correct JavaScript
+          MIME types and, where applicable, cross-origin isolation headers required by
+          deployed components; check <code>clayium://wisp</code>, the browser console,
+          and failed network requests after deployment.
+        </p>
+      </section>
+
+      <section id="troubleshooting" aria-labelledby="troubleshooting-title">
+        <h2 id="troubleshooting-title">Troubleshooting</h2>
+        <dl class="troubleshooting-list">
+          <dt>I opened <code>index.html</code> directly.</dt>
+          <dd>Use a static server. Start Python with <code>python3 -m http.server 8000</code> (or <code>py</code> on Windows) from the repository root, then open <code>http://localhost:8000</code>.</dd>
+
+          <dt>The Clayium window loads, but websites do not.</dt>
+          <dd>Check <code>clayium://wisp</code> and <strong>Settings → Network</strong>. Confirm the Wisp URL, server reachability, secure transport, and browser restrictions. Check console and network errors.</dd>
+
+          <dt>Clayium appears without styles, scripts, or themes.</dt>
+          <dd>Confirm the server's directory contains <code>index.html</code>. Serve every subdirectory and uploaded asset. Check for 404s, MIME-type failures, blocked mixed content, incorrect capitalization, and console errors.</dd>
+
+          <dt>Changes are not appearing.</dt>
+          <dd>Confirm you edited the directory being served. Reload bypassing cache. Clayium's service worker can require reloading or clearing Clayium browser cache; restarting only the static server does not clear an already cached browser page.</dd>
+
+          <dt>Can Clayium be installed with npm?</dt>
+          <dd>No npm package build or package installation is listed upstream. <code>npx serve .</code> merely runs a temporary static server. <code>npm serve</code> is not a Clayium installation command.</dd>
+        </dl>
+      </section>
+
+      <section id="resources" aria-labelledby="resources-title">
+        <h2 id="resources-title">Official upstream links</h2>
+        <ul class="two-column-links">
+          <li><a href="https://github.com/UserArham/clayium">Source repository</a></li>
+          <li><a href="https://userarham.github.io/clayium/">Hosted Clayium</a></li>
+          <li><a href="https://github.com/UserArham/clayium/blob/main/README.md">Upstream README</a></li>
+          <li><a href="https://github.com/UserArham/clayium/blob/main/LICENSE">Apache-2.0 license notice</a></li>
+          <li><a href="https://github.com/UserArham/clayium/blob/main/LICENSE.txt">Additional license notices</a></li>
+          <li><a href="https://github.com/UserArham/clayium/blob/main/SECURITY.md">Security policy</a></li>
+          <li><a href="https://github.com/UserArham/clayium/issues">Issues</a></li>
+          <li><a href="https://github.com/UserArham/clayium/discussions">Discussions</a></li>
+          <li><a href="https://github.com/UserArham/clayium/pulls">Pull requests</a></li>
+          <li><a href="https://github.com/UserArham/clayium/releases">Releases</a></li>
+        </ul>
+      </section>
+
+      <footer class="page-footer">
+        <p>Documentation for Clayium. Clayium is by <a href="https://github.com/UserArham">UserArham</a>; check upstream notices before redistributing.</p>
+        <p><a href="#top">Back to top</a></p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
